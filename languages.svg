@@ -22,16 +22,16 @@ rect.bg { fill: #151010 !important; stroke: #e0534b !important; stroke-opacity: 
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 83.9mb of code in 1382 edited files across 220 commits</small>
+                <small>estimation from 84.3mb of code in 1467 edited files across 227 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="246.67549224672794" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="246.67549224672794" y="0" width="115.27089277466571" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="361.94638502139367" y="0" width="94.52722418276178" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="456.4736092041554" y="0" width="3.5263907958445806" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="263.16484661927217" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="263.16484661927217" y="0" width="106.360793228113" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="369.52563984738515" y="0" width="87.22054894971613" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="456.74618879710124" y="0" width="3.2538112028987363" height="8" fill="#663399"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -43,7 +43,7 @@ rect.bg { fill: #151010 !important; stroke: #e0534b !important; stroke-opacity: 
                                 Python
                             </div>
                             <small>
-                                <div>53.63%</div>
+                                <div>57.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -54,7 +54,7 @@ rect.bg { fill: #151010 !important; stroke: #e0534b !important; stroke-opacity: 
                                 JavaScript
                             </div>
                             <small>
-                                <div>20.55%</div>
+                                <div>18.96%</div>
                             </small>
                         </div>
                     </section>
@@ -67,7 +67,7 @@ rect.bg { fill: #151010 !important; stroke: #e0534b !important; stroke-opacity: 
                                 HTML
                             </div>
                             <small>
-                                <div>25.06%</div>
+                                <div>23.12%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -78,7 +78,7 @@ rect.bg { fill: #151010 !important; stroke: #e0534b !important; stroke-opacity: 
                                 CSS
                             </div>
                             <small>
-                                <div>0.77%</div>
+                                <div>0.71%</div>
                             </small>
                         </div>
                     </section>
