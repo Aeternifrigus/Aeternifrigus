@@ -1,5 +1,1 @@
-# GitHub Stats:
-<p align="center">
-  <img src="stats.svg" width="49%" alt="GitHub Stats" />
-  <img src="languages.svg" width="49%" alt="Top Languages" />
-</p>
+<p align="center"><img src="./banner.svg" alt="Aeternifrigus: Python, C, C++, TypeScript, R" width="100%"></p>
